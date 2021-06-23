@@ -29,6 +29,7 @@ What comes after Chapter 6?
   * how to print three lines instead of one
   * ensuring you indent/outdent your code appropriately
   * introducing new variables to store intermediate results
+* The word "Scratch" is used on many pages but it's not really appropriate for most of them. In many cases "Hint(s)" would be better.
 
 ## Data
 
