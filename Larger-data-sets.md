@@ -13,3 +13,5 @@ We don't want large data sets being loaded into memory and staying there, so:
  * ensure that gets garbage collected
 
 This _may_ be overthinking it.
+
+Also, I think I'll write some code to generate the entire DATA-sep.txt file. Obviously the data itself needs to be generated, but an additional reason is that hand-crafting JSON data is painful.
