@@ -23,6 +23,13 @@ What comes after Chapter 6?
 * Dictionaries
 * Dynamic programming
 
+## Presentation
+
+* Some kind of "call-out" box for highlighting information, especially programming tips and warnings like (from early experience):
+  * how to print three lines instead of one
+  * ensuring you indent/outdent your code appropriately
+  * introducing new variables to store intermediate results
+
 ## Data
 
 * [[Larger data sets]] kept separate from the main JSON and loaded on demand and garbage collected. Some design questions here.
